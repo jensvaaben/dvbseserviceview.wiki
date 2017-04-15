@@ -8,7 +8,7 @@ Main features.
 
 ![dvbseserviceview main view](wiki/images/serviceview.png)
 
-Filter options for service view. Create a list og filter conditions for services to be either included or excluded in view. Multiple conditions of same attribute type are OR'ed. Conditions of different attribute types are AND'ed. In example below all services that include HbbTV feature will be included in service list. The 'features' attribute type is handled a bit special. To list all services with contains both mhp and hbbtv features create a feature filter with value 'mhp,hbbtv'. To list all services that contains at least either mhp or hbbtv feature create two feature filters with value 'mhp' and 'hbbtv'. 
+Filter options for service view. Create a list og filter conditions for services to be either included or excluded in view. Multiple conditions of same attribute type are OR'ed. Conditions of different attribute types are AND'ed. In example below all services that include HbbTV feature will be included in service list. The 'features' attribute type is handled a bit special. To list all services with contains both mhp and hbbtv features create a feature filter with value 'mhp,hbbtv'. To list all services that contains at least either mhp or hbbtv feature create two feature filters with values 'mhp' and 'hbbtv'. 
 
 ![dvbseserviceview main view](wiki/images/filter-config.png)
 
